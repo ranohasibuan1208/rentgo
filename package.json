@@ -1,0 +1,17 @@
+{
+  "name": "rentgo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node node_modules/vercel/dist/vc.js dev --yes",
+    "seed:admin": "node scripts/seed-admin.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2",
+    "bcryptjs": "^3.0.2"
+  },
+  "devDependencies": {
+    "vercel": "^48.1.0"
+  }
+}
